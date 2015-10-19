@@ -4,7 +4,7 @@ http://domain.tld/?s=irgendwas&action=update
 
 Am besten über die Shell:
 
-while true; do curl -L http://domain.tld/?s=irgendwas&action=update;done
+while true; do curl -L "http://domain.tld/?s=irgendwas&action=update"; done
 
 # Solr index rebuild
 
